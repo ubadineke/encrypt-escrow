@@ -1,5 +1,9 @@
 # Escrow Encrypt
 
+> **Note:** This is an example repository for videos in a Privacy Series.
+> - [Writing FHE Programs](https://youtu.be/_lxbHnVXiwE?si=oNC_DhOhFP1K31BU)
+> - [Testing FHE Programs with Litesvm](https://youtu.be/uESUBGi2DV8?si=kM9AyxrHU79MXdSH)
+
 A Solana Anchor program demonstrating atomic escrow with Fully Homomorphic Encryption (FHE). This example shows how to use encrypted state to facilitate trustless asset swaps where the success condition is determined by encrypted balance comparisons.
 
 ## Overview
